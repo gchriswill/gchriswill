@@ -5,7 +5,7 @@
 
 ## Summary
 
-Swift-focused software engineer and technical leader with experience across iOS, backend, and cloud-native systems. Served as a Principal Engineer at Verizon, co-led mobile development teams at Disney, and contributed to Apple Services Engineering through a contract engagement.
+A software and systems engineer and technical leader with experience across Apple platforms (iOS-watchOS-and tvOS), Android, backend, and cloud-native systems. Served as a Principal Engineer at Verizon, co-led mobile development teams at Disney, and contributed to Apple Services Engineering through a contract engagement.
 
 Hands-on work includes containerized Swift backend services at Apple, an iOS networking stack distributed across the organization as a Swift package, Swift concurrency modernization, augmented-reality experiences for Verizon 5G Home Internet and Disney PhotoPass, and Voicebot features for Verizon's Digital Assistant. Experience also includes technical assessments, mentoring, and cross-functional collaboration.
 
