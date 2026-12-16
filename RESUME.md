@@ -13,7 +13,7 @@ Hands-on work includes containerized Swift backend services at Apple, an iOS net
 ## Experience
 
 ### Software Engineer — Apple Services Engineering
-**Apple · Orlando, FL** — *August 2026 – October 2026*
+**Bayside Solutions · Orlando, FL** — *August 2026 – October 2026*
 
 Contracted through Bayside Solutions and assigned to the Apple Services Engineering group. Contributed to the design, development, integration, and operational excellence of cloud-native services, primarily in Swift, within containerized infrastructure.
 
