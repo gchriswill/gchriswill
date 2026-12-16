@@ -5,7 +5,7 @@
 
 ## Summary
 
-A software and systems engineer and technical leader with experience across Apple platforms (iOS-watchOS-and tvOS), Android, backend, and cloud-native systems. Served as a Principal Engineer at Verizon, co-led mobile development teams at Disney, and contributed to Apple Services Engineering through a contract engagement.
+A software-systems engineer and technical leader with experience across Apple platforms (iOS-watchOS-and tvOS), Android, backend, and cloud-native systems. Served as a Principal Engineer at Verizon, co-led mobile development teams at Disney, and contributed to Apple Services Engineering through a contract engagement.
 
 Hands-on work includes containerized Swift backend services at Apple, an iOS networking stack distributed across the organization as a Swift package, Swift concurrency modernization, augmented-reality experiences for Verizon 5G Home Internet and Disney PhotoPass, and Voicebot features for Verizon's Digital Assistant. Experience also includes technical assessments, mentoring, and cross-functional collaboration.
 
@@ -54,7 +54,7 @@ As a Senior Software Engineer on the PhotoPass team within the My Disney Experie
 - Provided guidance, mentorship, and support for PhotoPass technologies, including on-device and cloud-based machine learning initiatives, augmented reality, spatial computing, and mobile payment services.
 - Collaborated as a key contributor on:
   - The development of PhotoPass Lenses, with the integration of Snapchat CameraKit SDK alongside the Snap engineering team.
-  - The development of "Mural of Memories", an AR experience using geolocation and mapping to display 3D memories anchored to Cinderella Castle at Magic Kingdom, Walt Disney World.
+  - The development of Mural of Memories, an AR experience using geolocation and mapping to display 3D memories anchored to Cinderella Castle at Magic Kingdom, Walt Disney World.
 
 **Technologies and tools:** Xcode, Swift, Objective-C, agile software development, machine learning, augmented reality, Apple Pay, UIKit, GCD, PassKit, Jira, GitLab, and Git.
 
